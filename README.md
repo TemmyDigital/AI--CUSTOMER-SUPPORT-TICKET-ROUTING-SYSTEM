@@ -49,6 +49,3 @@ Airtable Ticket Database
 - Human escalation routing
 - Knowledge base integration
 
-## Screenshots
-
-(Add workflow and Airtable screenshots here)
