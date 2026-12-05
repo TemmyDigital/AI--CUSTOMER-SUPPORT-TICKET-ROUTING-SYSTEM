@@ -1,0 +1,29 @@
+# AI Customer Support & Ticket Routing System
+
+## Project Overview
+
+The AI Customer Support & Ticket Routing System is an automation workflow designed to help businesses manage customer inquiries more efficiently.
+
+The system receives customer messages, uses artificial intelligence to analyze and classify the request, and automatically creates structured support tickets in Airtable.
+
+## Business Problem
+
+Customer support teams often spend significant time manually reviewing customer messages, identifying issues, assigning priority, and creating tickets.
+
+This process can lead to:
+- Slow response times
+- Inconsistent ticket categorization
+- Manual data entry
+- Difficulty tracking customer issues
+
+## Solution
+
+This project automates the initial support workflow by combining automation, AI, and database management.
+
+The system:
+- Receives incoming customer messages through a webhook
+- Sends the message to OpenAI for analysis
+- Generates issue classification and summary
+- Creates a structured ticket record in Airtable
+
+## Workflow Architecture
